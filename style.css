@@ -33,6 +33,7 @@ li {
 
 button {
   border: none;
+  cursor: pointer;
 }
 
 .btn {
@@ -372,6 +373,8 @@ FEATURES ↓
 .section__subtitle {
   font-size: 18px;
   line-height: 28px;
+  letter-spacing: 1px;
+
   width: 100%;
   max-width: 576px;
 }
@@ -422,6 +425,38 @@ QUALITY WORK ↓
   display: flex;
   justify-content: space-between;
   align-items: center;
+}
+
+.quality__description {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 24px;
+  
+  width: calc(50%);
+  max-width: 576px;
+  margin-right: 50px;
+}
+
+.section__button {
+  border-radius: 500px;
+  width: 140px;
+  height: 42px;
+  margin-top: 12px;
+
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.quality__img--wrapper {
+  width: 50%;
+  margin: 0 56px;
+  border: 1px solid #a0aec0;
+}
+
+.quality__img {
+  width: 100%;
+  max-width: 576px;
 }
 
 /* 
