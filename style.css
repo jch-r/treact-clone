@@ -39,6 +39,10 @@ h1 {
   font-size: 48px;
 }
 
+p {
+  line-height: 26px;
+}
+
 .row {
   width: 100%;
   max-width: 1280px;
@@ -76,78 +80,6 @@ NAVBAR ↓
 
 nav {
   display: flex;
-  padding-top: 24px;
-}
-
-.nav__row {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-}
-
-.nav__logo {
-  display: flex;
-  align-items: center;
-  margin: 8px 0;
-  padding-bottom: 4px;
-  width: 40px;
-  height: 40px;
-}
-
-.nav__logo--title {
-  margin-left: 12px;
-  font-size: 24px;
-  margin-bottom: 4px;
-  letter-spacing: 0.5px;
-}
-
-.nav__links {
-  display: flex;
-  align-items: center;
-  margin-bottom: 4px;
-}
-
-.nav__link {
-  position: relative;
-  margin: 0 24px;
-  font-size: 14px;
-  font-weight: 600;
-  letter-spacing: 0.5px;
-  transition: all 300ms;
-}
-
-.nav__link:not(.nav__link--primary)::after {
-  content: "";
-  position: absolute;
-  left: 0;
-  bottom: -5px;
-  width: 100%;
-  height: 2px;
-  height: 40px;
-  opacity: 0;
-  background-color: #6415ff;
-  transition: opacity 300ms ease;
-}
-
-.nav__link:not(.nav__link--primary):hover::after {
-  opacity: 1;
-}
-
-.nav__link--login {
-  margin-left: 40px;
-}
-
-.nav__link--primary {
-  margin: 0;
-  padding: 12px 32px;
-  border: none;
-  border-radius: 30px;
-  background-color: #6415ff;
-  color: white;
-}
-
-.nav__link--primary:hover {
-  text-decoration: none;
 }
 
 .btn__menu {
@@ -228,40 +160,6 @@ header .row {
   display: flex;
   align-items: center;
   justify-content: space-between;
-}
-
-.header__description {
-  width: calc(100% - 65%);
-}
-
-.header__signup {
-  position: relative;
-  display: flex;
-  justify-items: center;
-  align-items: center;
-}
-
-.header__signup--email {
-  position: absolute;
-  border: 2px solid;
-  border-radius: 30px;
-}
-
-.header__signup--btn {
-  position: absolute;
-  background-color: #6415ff;
-  color: white;
-  border-radius: 30px;
-  z-index: 2;
-}
-
-.header__img--wrapper {
-  width: calc(100% - 35%);
-}
-
-.header__img {
-  width: 100%;
-  max-width: 768px;
 }
 
 /* 
