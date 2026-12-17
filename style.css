@@ -567,6 +567,74 @@ VALUES ↓
   align-items: center;
 }
 
+.values__description {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 26px;
+  width: 50%;
+  padding: 32px 64px 32px 0;
+}
+
+.values {
+  display: flex;
+}
+
+.value {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.value__img--money {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px;
+  border: none;
+  border-radius: 100%;
+  width: 36px;
+  height: 36px;
+  background-color: #9ae6b4;
+}
+
+.value__img--suitcase {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px;
+  border: none;
+  border-radius: 100%;
+  width: 36px;
+  height: 36px;
+  background-color: #feb2b2;
+}
+
+.value__title {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.value__title--name {
+  font-size: 20px;
+  font-weight: 700;
+  margin-left: 15px;
+}
+
+.value__description {
+  line-height: 25px;
+  color: #a0aec0;
+}
+
+.values__img--wrapper {
+  width: 50%;
+}
+
+.values__img {
+  width: 100%;
+}
+
 /*
 
 PRICING ↓
